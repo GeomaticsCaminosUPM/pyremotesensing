@@ -1,0 +1,169 @@
+# Sphinx build output
+docs/_build/
+_build/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+.venv/
+venv/
+
+# Documentation build files
+docs/build/
+
+# Python egg files
+*.egg-info/
+dist/
+/build/
+
+# Test / lint / tool caches (specific dirs only -- do NOT use a generic
+# "*cache*" glob, it also matches legitimate source files such as
+# spatial_cache.py / test_spatial_cache.py)
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Editor backups / scratch files
+*.bak
+*.orig
+*.swp
+
+# Secrets / credentials (no example/template files ever named this)
+**/api_keys.json
+**/secrets.txt
+**/.env
+**/.env.*
+
+# Large local test fixtures (regenerate/download locally, not committed)
+**/accessibility_streets.gpkg
+**/block.gpkg
+**/blockgroup.gpkg
+
+# ===== Processing results are never tracked (only code) =====
+# Anything a run produces -- data, tiles, maps, caches, logs, downloaded feeds / OSM extracts, audit tables -- stays local
+# and is regenerable by re-running the code. Test fixtures under tests/ are code assets and stay trackable.
+
+# Result / raw-data / cache file types (anywhere in the repo)
+*.parquet
+*.geoparquet
+*.gpkg
+*.geojson
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
+*.pmtiles
+*.mbtiles
+*.pbf
+*.osm.pbf
+*.tif
+*.tiff
+*.npy
+*.npz
+*.pkl
+*.pickle
+*.feather
+*.h5
+*.hdf5
+*.zip
+*.log
+nohup.out
+*.tmp
+*.part
+.cache/
+*_cache/
+_network_cache*/
+
+# Generated maps and audit/summary tables
+map.html
+combined_map.html
+*_map.html
+feed_report.json
+feed_exceptions.csv
+feed_audit.csv
+feed_size_audit.csv
+feeds_dropped_by_analysis_date.csv
+score_audit.csv
+stops_signature.txt
+h3_scheme_v*.txt
+
+# Secrets / local configuration
+api_keys.json
+*.env
+.env
+
+# Run output folders (anchored at the repo root)
+/data/
+/output/
+/outputs/
+/results/
+/figures/
+/logs/
+/tiles/
+
+# Test fixtures are code assets: keep them trackable even though they match the types above.
+!tests/**
+
+# Large generated test data / caches (must come after "!tests/**")
+tests/test_files/*.gpkg
+**/__pycache__/
+
+# compiled Python, also inside the whitelisted folders above (tests/**)
+**/__pycache__/
+*.pyc
+
+# ===== Local only: never in the public repository =====
+# API keys and credentials
+api_keys.json
+*.env
+.env
+*.key
+*.pem
+# notes about this machine and its processes (hosting, uploads, runs, local paths): keep them as *.local.md or under local/
+*.local.md
+/local/
+# hosting / upload scripts (the maps' hosting lives outside the repositories)
+/hosting/
+**/deploy_*.py
+**/dep_*.py
+# coding-agent session files
+.claude/
+CLAUDE.local.md
+
+# test fixtures are code assets
+!tests/test_files/**
+
+# --- auto-added: caches / build artifacts ---
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+*cache/
+.venv/
+venv/
+*.egg-info/
+/build/
+dist/
+.DS_Store
+Thumbs.db
+
+# generated documentation site
+/site/
+
+# commands of the user
+COMMIT_COMMANDS.txt
+
+# Outputs of the example notebooks: release docs-outputs (tools/docs_outputs.py)
+*_result.html
+
+# Examples: one folder each. Downloads and results stay in its data/.
+examples/*/data/*
